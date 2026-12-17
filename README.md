@@ -117,7 +117,7 @@ country_region_mapping (1) ──► (*) Tourism (*) ◄── (1) Date
 
 ## 📊 Stage 2: Power BI Dashboard
 
-Files: [`SriLanka_Tourism.pbix`](SriLanka_Tourism.pbix), [`SriLanka_Tourism_Dashboard.pdf`](SriLanka_Tourism_Dashboard.pdf) and [`SriLanka_Tourism_Dashboard.png`](SriLanka_Tourism_Dashboard.png).S
+Files: [`SriLanka_Tourism.pbix`](SriLanka_Tourism.pbix), [`SriLanka_Tourism_Dashboard.pdf`](SriLanka_Tourism_Dashboard.pdf) and [`SriLanka_Tourism_Dashboard.png`](SriLanka_Tourism_Dashboard.png)
 
 A one-page 16:9 dashboard built on 20,230 rows with a custom Sri Lankan themed canvas (Sigiriya, palm trees and a teal, gold and maroon palette).
 
