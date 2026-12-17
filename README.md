@@ -7,7 +7,7 @@
 
 A **Power BI** project that answers one business question: **which countries send the most visitors to Sri Lanka, and in which months do they arrive?** The dashboard covers **13.4 million arrivals** from **202 countries** across **106 months** (January 2018 to October 2026) on a single page.
 
-![Dashboard](powerbi/SriLanka_Tourism_Dashboard.png)
+![Dashboard](powerbi/Sri Lanka Tourism Dashboard.png)
 
 ---
 
@@ -117,7 +117,7 @@ country_region_mapping (1) ──► (*) Tourism (*) ◄── (1) Date
 
 ## 📊 Stage 2: Power BI Dashboard
 
-Files: [`powerbi/SriLanka_Tourism_Dashboard.pbix`](powerbi/SriLanka_Tourism_Dashboard.pbix), [`powerbi/SriLanka_Tourism_Dashboard.pdf`](powerbi/SriLanka_Tourism_Dashboard.pdf), [`powerbi/SriLanka_Tourism_Dashboard.png`](powerbi/SriLanka_Tourism_Dashboard.png) and the canvas [`powerbi/SriLanka_Tourism_Background.png`](powerbi/SriLanka_Tourism_Background.png)
+Files: [`powerbi/Sri Lanka Tourism.pbix`](powerbi/Sri Lanka Tourism.pbix), [`powerbi/Sri Lanka Tourism Dashboard.pdf`](powerbi/Sri Lanka Tourism Dashboard.pdf) and [`powerbi/Sri Lanka Tourism Dashboard.png`](powerbi/Sri Lanka Tourism Dashboard.png).
 
 A one-page 16:9 dashboard built on 20,230 rows with a custom Sri Lankan themed canvas (Sigiriya, palm trees and a teal, gold and maroon palette).
 
@@ -210,8 +210,7 @@ powerbi-sri-lanka-tourism-dashboard/
 └── powerbi/
     ├── SriLanka_Tourism_Dashboard.pbix
     ├── SriLanka_Tourism_Dashboard.pdf
-    ├── SriLanka_Tourism_Dashboard.png
-    └── SriLanka_Tourism_Background.png
+    └── SriLanka_Tourism_Dashboard.png
 ```
 
 ## ▶️ How to Reproduce
@@ -245,4 +244,4 @@ BSc Applied Data Analytics, University of Colombo
 
 🔗 [LinkedIn](https://www.linkedin.com/in/imanathul-reyyan) · 🌐 [Portfolio](https://imanathulreyyan.github.io)
 
-*Part of my data analytics portfolio.*
+*Project 14 of 19 in my data analytics portfolio (Excel → SQL → Power BI → combined projects).*
