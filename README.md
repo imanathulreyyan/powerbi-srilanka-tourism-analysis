@@ -207,10 +207,9 @@ powerbi-sri-lanka-tourism-dashboard/
 ├── README.md
 ├── data/                  (raw CSV is not stored, see Dataset)
 │   └── country_region_mapping.csv
-└── powerbi/
-    ├── SriLanka_Tourism_Dashboard.pbix
-    ├── SriLanka_Tourism_Dashboard.pdf
-    └── SriLanka_Tourism_Dashboard.png
+├── SriLanka_Tourism_Dashboard.pbix
+├── SriLanka_Tourism_Dashboard.pdf
+└── SriLanka_Tourism_Dashboard.png
 ```
 
 ## ▶️ How to Reproduce
