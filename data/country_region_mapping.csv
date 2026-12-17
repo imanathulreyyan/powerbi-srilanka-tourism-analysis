@@ -1,1 +1,205 @@
-
+Country,Region,Continent
+Afghanistan,South Asia,Asia
+Albania,Eastern Europe,Europe
+Algeria,Africa,Africa
+Andorra,Western Europe,Europe
+Angola,Africa,Africa
+Antarctica,Exclude (Aggregate),Exclude
+Antigua and Barbuda,Latin America & Caribbean,North America
+Argentina,Latin America & Caribbean,South America
+Armenia,Eastern Europe,Europe
+Aruba,Latin America & Caribbean,North America
+Australia,Oceania,Oceania
+Austria,Western Europe,Europe
+Azerbaijan,Eastern Europe,Europe
+Bahamas,Latin America & Caribbean,North America
+Bahrain,Middle East,Asia
+Bangladesh,South Asia,Asia
+Barbados,Latin America & Caribbean,North America
+Belarus,Eastern Europe,Europe
+Belgium,Western Europe,Europe
+Belize,Latin America & Caribbean,North America
+Benin,Africa,Africa
+Bhutan,South Asia,Asia
+Bolivia,Latin America & Caribbean,South America
+Bosnia and Herzegovina,Eastern Europe,Europe
+Botswana,Africa,Africa
+Brazil,Latin America & Caribbean,South America
+Brunei Darussalam,South East Asia,Asia
+Bulgaria,Eastern Europe,Europe
+Burkina Faso,Africa,Africa
+Burundi,Africa,Africa
+Cambodia,South East Asia,Asia
+Cameroon,Africa,Africa
+Canada,North America,North America
+Cape Verde,Africa,Africa
+Central African Republic,Africa,Africa
+Chad,Africa,Africa
+Chile,Latin America & Caribbean,South America
+China,East Asia,Asia
+Colombia,Latin America & Caribbean,South America
+Comoros,Africa,Africa
+Costa Rica,Latin America & Caribbean,North America
+Cote d'Ivoire,Africa,Africa
+Croatia,Eastern Europe,Europe
+Cuba,Latin America & Caribbean,North America
+Cyprus,Western Europe,Europe
+Czech Republic,Eastern Europe,Europe
+Democratic Republic of Congo,Africa,Africa
+Denmark,Western Europe,Europe
+Djibouti,Africa,Africa
+Dominica,Latin America & Caribbean,North America
+Dominican Republic,Latin America & Caribbean,North America
+Ecuador,Latin America & Caribbean,South America
+Egypt,Africa,Africa
+El Salvador,Latin America & Caribbean,North America
+Equatorial Guinea,Africa,Africa
+Eritrea,Africa,Africa
+Estonia,Eastern Europe,Europe
+Eswatini,Africa,Africa
+Ethiopia,Africa,Africa
+European Union,Exclude (Aggregate),Exclude
+Fiji,Oceania,Oceania
+Finland,Western Europe,Europe
+France,Western Europe,Europe
+Gabon,Africa,Africa
+Gambia,Africa,Africa
+Georgia,Eastern Europe,Europe
+Germany,Western Europe,Europe
+Ghana,Africa,Africa
+Greece,Western Europe,Europe
+Grenada,Latin America & Caribbean,North America
+Guam,Oceania,Oceania
+Guatemala,Latin America & Caribbean,North America
+Guinea,Africa,Africa
+Guinea-Bissau,Africa,Africa
+Guyana,Latin America & Caribbean,South America
+Haiti,Latin America & Caribbean,North America
+Honduras,Latin America & Caribbean,North America
+Hong Kong,East Asia,Asia
+Hungary,Eastern Europe,Europe
+Iceland,Western Europe,Europe
+India,South Asia,Asia
+Indonesia,South East Asia,Asia
+Iran,Middle East,Asia
+Iraq,Middle East,Asia
+Ireland,Western Europe,Europe
+Isle of Man,Western Europe,Europe
+Israel,Middle East,Asia
+Italy,Western Europe,Europe
+Jamaica,Latin America & Caribbean,North America
+Japan,East Asia,Asia
+Jordan,Middle East,Asia
+Kazakhstan,Central Asia,Asia
+Kenya,Africa,Africa
+Kiribati,Oceania,Oceania
+Kosovo,Eastern Europe,Europe
+Kuwait,Middle East,Asia
+Kyrgyzstan,Central Asia,Asia
+Laos,South East Asia,Asia
+Latvia,Eastern Europe,Europe
+Lebanon,Middle East,Asia
+Lesotho,Africa,Africa
+Liberia,Africa,Africa
+Libya,Africa,Africa
+Liechtenstein,Western Europe,Europe
+Lithuania,Eastern Europe,Europe
+Luxembourg,Western Europe,Europe
+Madagascar,Africa,Africa
+Malawi,Africa,Africa
+Malaysia,South East Asia,Asia
+Maldives,South Asia,Asia
+Mali,Africa,Africa
+Malta,Western Europe,Europe
+Marshall Islands,Oceania,Oceania
+Mauritania,Africa,Africa
+Mauritius,Africa,Africa
+Mexico,North America,North America
+Micronesia,Oceania,Oceania
+Moldova,Eastern Europe,Europe
+Monaco,Western Europe,Europe
+Mongolia,East Asia,Asia
+Montenegro,Eastern Europe,Europe
+Morocco,Africa,Africa
+Mozambique,Africa,Africa
+Myanmar,South East Asia,Asia
+Namibia,Africa,Africa
+Nauru,Oceania,Oceania
+Nepal,South Asia,Asia
+Netherlands,Western Europe,Europe
+Netherlands Antilles,Western Europe,Europe
+New Zealand,Oceania,Oceania
+Nicaragua,Latin America & Caribbean,North America
+Niger,Africa,Africa
+Nigeria,Africa,Africa
+North Korea,East Asia,Asia
+North Macedonia,Eastern Europe,Europe
+Norway,Western Europe,Europe
+Oman,Middle East,Asia
+Pakistan,South Asia,Asia
+Palau,Oceania,Oceania
+Palestinian Territories,Middle East,Asia
+Panama,Latin America & Caribbean,North America
+Papua New Guinea,Oceania,Oceania
+Paraguay,Latin America & Caribbean,South America
+Peru,Latin America & Caribbean,South America
+Philippines,South East Asia,Asia
+Poland,Eastern Europe,Europe
+Portugal,Western Europe,Europe
+Qatar,Middle East,Asia
+Republic of Congo,Africa,Africa
+Romania,Eastern Europe,Europe
+Russian Federation,Eastern Europe,Europe
+Rwanda,Africa,Africa
+Saint Barthelemy,Latin America & Caribbean,North America
+Saint Kitts and Nevis,Latin America & Caribbean,North America
+Saint Lucia,Latin America & Caribbean,North America
+Saint Vincent and the Grenadines,Latin America & Caribbean,North America
+Samoa,Oceania,Oceania
+San Marino,Western Europe,Europe
+Sao Tome and Principe,Africa,Africa
+Saudi Arabia,Middle East,Asia
+Senegal,Africa,Africa
+Serbia,Eastern Europe,Europe
+Seychelles,Africa,Africa
+Sierra Leone,Africa,Africa
+Singapore,South East Asia,Asia
+Slovakia,Eastern Europe,Europe
+Slovenia,Eastern Europe,Europe
+Solomon Islands,Oceania,Oceania
+Somalia,Africa,Africa
+South Africa,Africa,Africa
+South Korea,East Asia,Asia
+South Sudan,Africa,Africa
+Spain,Western Europe,Europe
+Sudan,Africa,Africa
+Suriname,Latin America & Caribbean,South America
+Sweden,Western Europe,Europe
+Switzerland,Western Europe,Europe
+Syrian Arab Republic,Middle East,Asia
+Taiwan,East Asia,Asia
+Tajikistan,Central Asia,Asia
+Tanzania,Africa,Africa
+Thailand,South East Asia,Asia
+Timor-Leste,South East Asia,Asia
+Togo,Africa,Africa
+Tonga,Oceania,Oceania
+Trinidad and Tobago,Latin America & Caribbean,North America
+Tunisia,Africa,Africa
+Turkey,Middle East,Asia
+Turkmenistan,Central Asia,Asia
+Tuvalu,Oceania,Oceania
+Uganda,Africa,Africa
+Ukraine,Eastern Europe,Europe
+United Arab Emirates,Middle East,Asia
+United Kingdom,Western Europe,Europe
+United States,North America,North America
+Uruguay,Latin America & Caribbean,South America
+Uzbekistan,Central Asia,Asia
+Vanuatu,Oceania,Oceania
+Vatican City,Western Europe,Europe
+Venezuela,Latin America & Caribbean,South America
+Vietnam,South East Asia,Asia
+Yemen,Middle East,Asia
+Zambia,Africa,Africa
+Zimbabwe,Africa,Africa
